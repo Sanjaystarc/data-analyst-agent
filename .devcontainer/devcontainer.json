@@ -1,0 +1,20 @@
+{
+  "name": "Python 3 & Data Analysis",
+  "image": "mcr.microsoft.com/devcontainers/python:0-3.11",
+  
+  // Install libraries from requirements.txt after the container is built
+  "postCreateCommand": "pip install --no-cache-dir -r requirements.txt",
+  
+  "customizations": {
+    "vscode": {
+      "settings": {},
+      "extensions": [
+        "ms-python.python", // Python language support
+        "ms-toolsai.jupyter" // Jupyter/Notebook support
+      ]
+    }
+  },
+  
+  // Automatically forward port 8888 for running web apps (optional for this project)
+  "forwardPorts": [8888]
+}
